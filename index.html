@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Auto Crypto Scanner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2>?? Auto Crypto Scanner</h2>
+    <p>Pilih coin untuk melihat analisa otomatis</p>
+  </header>
+
+  <main>
+    <div id="coin-list"></div>
+  </main>
+
+  <footer>
+    <p>Created by <b>ZAIN.NET</b> | WA: 085231176597</p>
+  </footer>
+
+  <script>
+    const coins = ["BTCUSDT","ETHUSDT","BNBUSDT","XRPUSDT","ADAUSDT","SOLUSDT","DOGEUSDT","DOTUSDT","MATICUSDT","AVAXUSDT"];
+    const container = document.getElementById("coin-list");
+
+    coins.forEach(c => {
+      const link = document.createElement("a");
+      link.href = `coin.html?symbol=${c}`;
+      link.innerText = `Analisa ${c}`;
+      link.className = "coin-link";
+      container.appendChild(link);
+    });
+  </script>
+</body>
+</html>
